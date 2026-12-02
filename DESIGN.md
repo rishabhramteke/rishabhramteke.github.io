@@ -163,7 +163,7 @@ One wine ink printed at three strengths on cool, slightly green-grey survey pape
 ### Neutral
 - **Survey Paper** (survey-paper): the page ground, every furniture panel's fill, and the knockout halo behind lettering. Also the globe sphere, so the far side reads as hidden.
 - **Shaded Paper** (survey-paper-shade): Sheet 2's ground, so the journal reads as a different sheet of the same series. Also the scrollbar track.
-- **Wine-Black Ink** (wine-black-ink): body text, point labels, note text, form input text.
+- **Wine-Black Ink** (wine-black-ink): body text, point labels, note text, the contact links at rest.
 - **Faded Ink** (ink-faded): secondary prose: ledes, title-block values, journal stop notes, gazetteer figures, colophon, scale labels.
 - **Neatline Rule** (neatline-rule): the 1.5px border of the neatline and every furniture box, the scale bar outline, the grid ticks, input underlines.
 - **Soft Rule** (rule-soft): 1px dividers inside furniture (gazetteer rows, the title block's "next sheet" link, the colophon).
@@ -190,7 +190,7 @@ All three are self-hosted (`assets/fonts/fonts.css`), Latin and Latin Extended s
 
 ### Hierarchy
 - **Display** (Barlow Condensed 600, clamp(2.6rem, 4.4vw, 4.4rem), 1.02): the person's name in the legend box; on Travel, the sheet heading (clamp(2.2rem, 3.6vw, 3.6rem)). Deep wine, balanced wrap.
-- **Headline** (Barlow Condensed 600, clamp(2.2rem, 4vw, 3.4rem), 1.02): section headings (Journal, Write to me). Deep wine.
+- **Headline** (Barlow Condensed 600, clamp(2.2rem, 4vw, 3.4rem), 1.02): section headings (Journal, Reach out to me). Deep wine.
 - **Title** (Barlow Condensed 600, 1.45rem, 1.1, 0.02em): title-block titles ("Sheet 1 · Work"); journal stop titles at 1.35rem.
 - **Lede** (Source Serif 4 400, 1.16–1.18rem, 1.42–1.5): the role line under the name and the lede under section headings. Max 36–46ch.
 - **Body** (Barlow 400, 1.0625rem, 1.55): base text and links; links and actions at 500–600.
@@ -198,7 +198,7 @@ All three are self-hosted (`assets/fonts/fonts.css`), Latin and Latin Extended s
 - **Note** (Source Serif 4 400, 0.97rem, 1.45): the survey note that lifts from a point.
 - **Annotation** (Source Serif 4 italic 400, 0.86–1.02rem): title-block values, journal stop notes, projection notes, the colophon, the quote attribution.
 - **Readout** (Barlow Condensed 600, 0.8–0.84rem, 0.07em, tabular figures): coordinates under the name, note meta (grid square and height), the cursor readout (0.14em).
-- **Label caps** (Barlow Condensed 600, 0.74rem, 0.16em, uppercase): title-block keys, the gazetteer caption; form labels at 0.8rem, 0.2em.
+- **Label caps** (Barlow Condensed 600, 0.74rem, 0.16em, uppercase): title-block keys, the gazetteer caption; the contact link labels at 0.8rem, 0.2em.
 - **Tick** (Barlow Condensed 500, 0.78rem, 0.3em): the A–H and 1–n grid ticks inside the neatline, in rule colour.
 - **Map lettering** (Barlow 500, 15px in sheet units, tabular): contour values in wine and spot heights in deep wine (14px), rotated along the line, knocked out with a 4px paper stroke.
 
@@ -225,7 +225,6 @@ The system is flat. Depth comes from print, not light: separate overprint layers
 
 ### Shadow Vocabulary
 - **Paper halo** (`text-shadow: 0 0 2px paper, 0 0 2px paper, 0 0 3px paper, 1px 1px 0 paper, -1px -1px 0 paper`): a cartographic knockout behind lettering that sits over contours (point labels, the cursor readout). It reads as cleared paper, not as a shadow. In SVG the same job is done by `paint-order: stroke` with a 4px paper stroke.
-- **Focus underline** (`box-shadow: 0 1.5px 0 wine`): thickens a form field's underline to 3px on focus. Its only use.
 
 ### Named Rules
 **The Overprint Rule.** Depth is the sheet's layers parting: ordinary contours (depth 0.2), index contours and lettering (depth 0.45), plotted points (depth 1.15). Never fake depth with a shadow, blur or gradient.
@@ -239,7 +238,7 @@ Square corners everywhere (0px). Boxes are drawn with a 1.5px solid neatline rul
 ### Buttons
 Restrained and printed: a solid block of ink, no radius, no shadow.
 - **Shape:** square (0px).
-- **Primary:** wine fill, paper text, Barlow 500, .5rem 1.05rem padding (the Résumé action in the legend). The form submit uses the same fill at Barlow 600 1rem with .85rem 1.4rem padding.
+- **Primary:** wine fill, paper text, Barlow 500, .5rem 1.05rem padding (the Résumé action in the legend).
 - **Hover / Focus:** fill shifts to deep wine over .25s on the house ease; focus is a 2px wine outline offset 3px (global).
 - **Secondary:** underlined text links in the same row (LinkedIn, Scholar, GitHub, Contact), 1px underline at .22em offset, wine on hover.
 
@@ -276,7 +275,7 @@ A WebGL orthographic-feeling globe: a paper sphere, a wine graticule every 20° 
 A centred band between sheets on the page ground: the quote in condensed 600 uppercase at 0.22em in deep wine, attribution on the same line in italic serif after a dash.
 
 ### Imprint
-The closing band: a headline, a row of underlined links, the underline-field contact form, and a colophon in italic serif above a soft rule.
+The closing band: a headline, a one-line invitation in serif, a row of contact links (a 1.6rem single-color brand glyph beside a label-caps name; ink at rest, wine on hover; the résumé is an outlined document glyph), and a colophon in italic serif above a soft rule. There is no contact form, so no email address appears in the page.
 
 ### Motion Grammar
 - **House ease:** cubic-bezier(.16, 1, .3, 1) for every transition.

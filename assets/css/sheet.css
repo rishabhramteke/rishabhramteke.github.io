@@ -163,17 +163,13 @@ h1, h2 { font-family: var(--cond); font-weight: 600; color: var(--wine-deep); le
 .route-gaz td { text-align: right; color: var(--ink-2); border-top: 1px solid var(--rule-soft); white-space: nowrap; padding-left: .8rem; }
 
 /* ---------- Imprint ---------- */
-.imprint { max-width: 72rem; margin: 0 auto; padding: clamp(4rem, 8vw, 6.5rem) var(--gutter) 3rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 5rem); }
+.imprint { max-width: 72rem; margin: 0 auto; padding: clamp(4rem, 8vw, 6.5rem) var(--gutter) 3rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); }
 .imp-text p { font: 400 1.18rem/1.5 var(--serif); color: var(--ink-2); max-width: 40ch; margin: .8rem 0 1.4rem; }
-.imp-links { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-weight: 600; }
-.imp-links a { text-decoration: underline; }
-.imp-form { display: grid; gap: 1.1rem; }
-.imp-form label { display: grid; gap: .35rem; font: 600 .8rem/1 var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--wine); }
-.imp-form input, .imp-form textarea { font: 400 1.05rem/1.45 var(--serif); color: var(--ink); background: transparent; border: 0; border-bottom: 1.5px solid var(--rule); padding: .45rem 0; border-radius: 0; caret-color: var(--wine); resize: vertical; }
-.imp-form input:focus, .imp-form textarea:focus { outline: none; border-bottom-color: var(--wine); box-shadow: 0 1.5px 0 var(--wine); }
-.imp-form input:user-invalid, .imp-form textarea:user-invalid { border-bottom-color: #A3122E; }
-.imp-form button { justify-self: start; font: 600 1rem/1 var(--sans); background: var(--wine); color: var(--paper); border: 0; padding: .85rem 1.4rem; cursor: pointer; transition: background .25s var(--ease); }
-.imp-form button:hover { background: var(--wine-deep); }
+.imp-links { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem 2.2rem; }
+.imp-links a { display: inline-flex; align-items: center; gap: .65rem; padding: .35rem 0; text-decoration: none; font: 600 .8rem/1 var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--ink); transition: color .25s var(--ease); }
+.imp-links a:hover { color: var(--wine); }
+.imp-links svg { width: 1.6rem; height: 1.6rem; flex: none; fill: currentColor; }
+.imp-links svg.doc { fill: none; stroke: currentColor; stroke-width: 1.6; }
 .colophon { grid-column: 1 / -1; margin: 2rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--rule-soft); font: italic 400 .88rem/1.5 var(--serif); color: var(--ink-2); }
 
 /* ---------- Mid widths: keep the legend from swallowing the map ---------- */
