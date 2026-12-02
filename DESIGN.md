@@ -240,7 +240,7 @@ Restrained and printed: a solid block of ink, no radius, no shadow.
 - **Shape:** square (0px).
 - **Primary:** wine fill, paper text, Barlow 500, .5rem 1.05rem padding (the Résumé action in the legend).
 - **Hover / Focus:** fill shifts to deep wine over .25s on the house ease; focus is a 2px wine outline offset 3px (global).
-- **Secondary:** underlined text links in the same row (LinkedIn, Scholar, GitHub, Contact), 1px underline at .22em offset, wine on hover.
+- **Secondary:** underlined text links in the same row (LinkedIn, Scholar, GitHub), 1px underline at .22em offset, wine on hover.
 
 ### Inputs / Fields
 - **Style:** underline only. Transparent ground, a 1.5px rule along the bottom, square, Source Serif 4 1.05rem text, wine caret. Labels above in label caps (0.8rem, 0.2em, uppercase, wine).
