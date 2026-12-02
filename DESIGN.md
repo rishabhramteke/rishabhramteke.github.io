@@ -275,7 +275,7 @@ A WebGL orthographic-feeling globe: a paper sphere, a wine graticule every 20° 
 A centred band between sheets on the page ground: the quote in condensed 600 uppercase at 0.22em in deep wine, attribution on the same line in italic serif after a dash.
 
 ### Imprint
-The closing band: a headline, a one-line invitation in serif, a row of contact links (a 1.6rem single-color brand glyph beside a label-caps name; ink at rest, wine on hover; the résumé is an outlined document glyph), and a colophon in italic serif above a soft rule. There is no contact form, so no email address appears in the page.
+The closing band: a headline, a row of contact links (a 1.6rem single-color brand glyph beside a label-caps name; ink at rest, wine on hover; the résumé is an outlined document glyph), and a colophon in italic serif above a soft rule. There is no contact form, so no email address appears in the page.
 
 ### Motion Grammar
 - **House ease:** cubic-bezier(.16, 1, .3, 1) for every transition.
