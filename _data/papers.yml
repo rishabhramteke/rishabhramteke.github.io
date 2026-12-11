@@ -8,7 +8,7 @@
 #   deadline / decision: YYYY-MM-DD, or leave out when not announced (note says why)
 #   outcome: accepted | rejected | withdrawn | revise (leave out while pending)
 # When a paper is published, move it to _posts/publications and delete it here.
-updated: 2026-11-24
+updated: 2026-12-11
 papers:
   - title: "PANDORA-COVID: A 2020–2022 Reddit Personality Graph and Leakage Protocol"
     question: >-
@@ -79,22 +79,19 @@ papers:
     field: Computational social science · time use · OpenStreetMap
     status: drafting
     route:
-      - venue: ACM Web Science Conference 2027 (WebSci '27)
-        place: Singapore, 25–28 May 2027
+      - venue: International AAAI Conference on Web and Social Media (ICWSM 2027)
+        place: Edinburgh, 2027
         kind: Conference, full paper
         role: target
-        deadline: 2026-12-15
-        decision: 2027-02-18
-        url: https://websci27.webscience.org/
+        deadline: 2027-01-15
+        decision: 2027-03-15
+        note: January round. A revise-and-resubmit decision in this round moves the paper to ICWSM 2028.
+        url: https://www.icwsm.org/2027/
       - venue: International Conference on Computational Social Science (IC2S2 2027)
         place: Milan, 2027
         kind: Abstract, non-archival
         role: companion
         note: Call not out yet; earlier editions closed in late February.
-      - venue: EPJ Data Science
-        kind: Journal
-        role: fallback
-        note: Open submission.
 
   - title: Do Homes Face the Sun?
     question: >-
@@ -108,7 +105,7 @@ papers:
         kind: Conference, full paper
         role: target
         deadline: 2027-01-29
-        note: Decision date not announced yet.
+        decision: 2027-03-26
         url: https://geods.github.io/GIScience2027
       - venue: International Conference on Computational Social Science (IC2S2 2027)
         place: Milan, 2027
@@ -119,6 +116,21 @@ papers:
         kind: Journal
         role: fallback
         note: Open submission.
+
+  - title: "Obeyed but Not Followed: Did a Royal Decree Turn the Grids of Spanish American Towns?"
+    question: >-
+      Spain's 1573 Ordinances told founders of new towns in the Americas how to lay out their
+      streets. Did towns founded after the decree point their street grids any differently?
+    field: Urban history · urban form · OpenStreetMap
+    status: drafting
+    route:
+      - venue: 20th International Conference on Computational Urban Planning and Urban Management (CUPUM 2027)
+        place: Sydney, 5–10 July 2027
+        kind: Conference, extended abstract
+        role: target
+        deadline: 2027-02-12
+        decision: 2027-04-09
+        url: https://cupum2027.com.au/call-for-papers/
 
   - title: Self-Declared Membership as a Shortcut in Personality Graphs
     question: >-
